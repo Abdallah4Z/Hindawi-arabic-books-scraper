@@ -1,0 +1,39 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.env/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment / secrets
+.env
+*.env
+
+# Data & outputs (generated, large, or derived)
+*.parquet
+*.txt
+!requirements.txt
+
+# Reports (generated)
+duplicates_report.json
+short_sections_report.json
+
+# Cache
+.cache/
+
+# Jupyter
+.ipynb_checkpoints/
